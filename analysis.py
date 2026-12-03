@@ -1,4 +1,3 @@
-"""AI-assisted CMP6202 study starter, generated with ChatGPT (OpenAI, 3 Dec 2026).
 Reproduce and verify before submitting. Data: https://plotnine.org/reference/diamonds.html
 Model selection: https://scikit-learn.org/stable/modules/grid_search.html
 """
