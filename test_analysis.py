@@ -1,4 +1,3 @@
-"""Checks for the AI-assisted example (ChatGPT, 3 Dec 2026)."""
 import unittest
 import numpy as np
 import pandas as pd
