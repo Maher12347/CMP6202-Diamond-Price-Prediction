@@ -1,5 +1,4 @@
-"""Supplementary AI-assisted experiment (ChatGPT, 3 Dec 2026).
-Reproduce and verify. The original holdout has been viewed, so select on
+""" Reproduce and verify. The original holdout has been viewed, so select on
 original training folds and compare on a fresh disjoint audit sample.
 """
 from pathlib import Path
