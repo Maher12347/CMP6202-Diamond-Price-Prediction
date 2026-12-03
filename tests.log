@@ -1,0 +1,8 @@
+test_overlap_rejected (test_analysis.GroupingTests.test_overlap_rejected) ... ok
+test_profile_ignores_price_and_dimensions (test_analysis.GroupingTests.test_profile_ignores_price_and_dimensions) ... ok
+test_real_split_and_folds (test_analysis.GroupingTests.test_real_split_and_folds) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.141s
+
+OK

@@ -1,0 +1,26 @@
+{
+  "raw": 53940,
+  "duplicates": 146,
+  "invalid": 19,
+  "eligible": 53775,
+  "sample": 5000,
+  "train": 3999,
+  "test": 1001,
+  "best": "Forest reduced",
+  "median": 2369.0,
+  "mean": 3895.1640410102527,
+  "max_y": 9.34,
+  "max_z": 6.27,
+  "min": 335,
+  "max": 18818,
+  "repeated_profiles": 0,
+  "repeated_reduced_profiles": 89,
+  "reduced_overlap": 0
+}
+          model      CV_MAE     CV_SD                                                   params   train_MAE  train_RMSE  train_R2    test_MAE   test_RMSE   test_R2
+          Dummy 2772.543699 82.406706                                                       {} 2772.077519 4252.208479 -0.147865 2699.640360 4145.298422 -0.139169
+ Ridge baseline  710.224897 30.397837                                                       {}  701.933894 1065.676584  0.927904  743.860307 1197.936204  0.904864
+Forest baseline  401.267965 30.449798                                                       {}  145.261534  293.521756  0.994531  391.686938  820.003978  0.955423
+Log-Ridge tuned  418.552582 35.185580                           {'model__regressor__alpha': 1}  413.751464  792.741816  0.960104  422.741405  837.994554  0.953446
+   Forest tuned  401.267965 30.449798 {'model__max_depth': None, 'model__min_samples_leaf': 1}  145.261534  293.521756  0.994531  391.686938  820.003978  0.955423
+ Forest reduced  385.511076 26.590832 {'model__max_depth': None, 'model__min_samples_leaf': 1}  140.472490  281.898025  0.994955  374.149233  767.844278  0.960914

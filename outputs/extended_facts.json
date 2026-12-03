@@ -1,0 +1,16 @@
+{
+  "baseline_cv_MAE": 385.51107575910754,
+  "baseline_cv_SD": 26.590832293531797,
+  "candidates": 12,
+  "folds": 5,
+  "best_params": {
+    "model__max_depth": null,
+    "model__max_features": 1.0,
+    "model__min_samples_leaf": 1,
+    "model__n_estimators": 128
+  },
+  "cv_MAE": 379.84265928289426,
+  "cv_SD": 25.852064775171584,
+  "audit_rows": 1000,
+  "eligible_audit_rows": 45924
+}

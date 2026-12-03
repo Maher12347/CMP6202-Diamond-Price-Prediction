@@ -1,0 +1,19 @@
+{
+  "raw": 53940,
+  "duplicates": 146,
+  "invalid": 19,
+  "eligible": 53775,
+  "sample": 5000,
+  "train": 3999,
+  "test": 1001,
+  "best": "Forest reduced",
+  "median": 2369.0,
+  "mean": 3895.1640410102527,
+  "max_y": 9.34,
+  "max_z": 6.27,
+  "min": 335,
+  "max": 18818,
+  "repeated_profiles": 0,
+  "repeated_reduced_profiles": 89,
+  "reduced_overlap": 0
+}
