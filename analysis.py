@@ -1,4 +1,4 @@
-Reproduce and verify before submitting. Data: https://plotnine.org/reference/diamonds.html
+"""Reproduce and verify before submitting. Data: https://plotnine.org/reference/diamonds.html
 Model selection: https://scikit-learn.org/stable/modules/grid_search.html
 """
 from pathlib import Path
